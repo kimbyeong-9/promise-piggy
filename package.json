@@ -1,0 +1,21 @@
+{
+  "name": "promise-piggy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Time-locked piggy bank DApp",
+  "scripts": {
+    "dev": "npm run dev --prefix frontend",
+    "build": "npm run build --prefix frontend",
+    "preview": "npm run preview --prefix frontend",
+    "lint": "npm run lint --prefix frontend",
+    "lint:fix": "npm run lint:fix --prefix frontend",
+    "format": "npm run format --prefix frontend",
+    "test:contracts": "cd contracts && forge test",
+    "test:contracts:verbose": "cd contracts && forge test -vvv",
+    "test:contracts:gas": "cd contracts && forge test --gas-report",
+    "install:all": "cd frontend && npm install"
+  },
+  "keywords": ["ethereum", "smart-contract", "dapp", "defi"],
+  "author": "",
+  "license": "MIT"
+}
